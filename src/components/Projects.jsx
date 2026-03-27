@@ -11,7 +11,7 @@ const projects = [
     impact: "Automated price tracking and reduced manual monitoring effort.",
     challenge: "Handling dynamic scraping and scheduling reliable cron jobs.",
     techStack: ["Node.js", "Express", "MongoDB", "React", "Puppeteer"],
-    github: "https://github.com/ravii333/moneyprism",
+    github: "https://github.com/ravii333/Money-Prism",
     live: null
   },
   {
@@ -22,8 +22,8 @@ const projects = [
     impact: "Enabled structured and secure access to academic resources.",
     challenge: "Handling file security and CORS restrictions.",
     techStack: ["Node.js", "Express", "MongoDB", "React", "Cloudinary"],
-    github: "https://github.com/ravii333/arcshelf",
-    live: "https://arcshelf.example.com"
+    github: "https://github.com/ravii333/Arcshelf",
+    live: "https://arcshelf.vercel.app/"
   }
 ];
 
